@@ -22,8 +22,6 @@ export class Player {
     this.raycaster = new THREE.Raycaster();
     this.raycaster.far = 5; // Don't detect things too far away
 
-    this.camera.position.set(0, this.height, 0);
-
     this.initReticle();
     this.initPointerLock();
   }

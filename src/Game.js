@@ -87,7 +87,17 @@ export class Game {
     loader.load('https://unpkg.com/three@0.157.0/examples/fonts/helvetiker_regular.typeface.json', (font) => {
       this.font = font;
       this.createRooms(roomData, null, new THREE.Vector3(0, 0, 0));
+      this.setInitialPlayerPosition();
     });
+  }
+
+  setInitialPlayerPosition() {
+    if (this.currentRoom && this.player) {
+      const newPlayerPos = this.currentRoom.meshGroup.position.clone();
+      newPlayerPos.y = this.player.height;
+      newPlayerPos.z -= (this.currentRoom.depth / 2) - 2;
+      this.player.camera.position.copy(newPlayerPos);
+    }
   }
 
   createEndingSign(room, endingNumber) {
