@@ -4,12 +4,15 @@
   "description": "A small starter project for a three.js game.",
   "main": "src/main.js",
   "scripts": {
-    "start": "npx serve . -l 3000"
+    "start": "npx serve . -l 3000",
+    "test": "npx playwright test"
   },
   "dependencies": {
     "three": "^0.157.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "playwright": "^1.55.1",
     "serve": "^14.2.0"
   }
 }
