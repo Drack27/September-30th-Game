@@ -1,3 +1,5 @@
+import * as THREE from 'three';
+
 export class Room {
   constructor(scene, width, height, depth, color) {
     this.scene = scene;

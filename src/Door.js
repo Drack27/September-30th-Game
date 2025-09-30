@@ -1,3 +1,5 @@
+import * as THREE from 'three';
+
 export class Door {
   constructor(scene, room, position, rotation) {
     this.scene = scene;

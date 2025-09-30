@@ -1,3 +1,4 @@
+import * as THREE from 'three';
 import { Room } from './Room.js';
 import { Door } from './Door.js';
 import { FontLoader } from 'three/addons/loaders/FontLoader.js';
